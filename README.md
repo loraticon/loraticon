@@ -13,7 +13,7 @@
 - **[연구 노트 (Research Note)](https://m.blog.naver.com/loraticon/224195394240)** - 흩어진 자료를 모아주는 체계적인 연구일지 시스템 [노션 공식 마켓플레이스 바로가기](https://www.notion.com/templates/research-note)
 - **[가벼운 일기쓰기의 시작, 데일리 픽](https://m.blog.naver.com/loraticon/224104425685)** - 하루의 순간을 사진으로 담아 피드처럼 기록하는 감성 일기 다이어리 [노션 공식 마켓플레이스 바로가기](https://www.notion.com/templates/daily-pick)
 - **[무너진 루틴을 되돌리는 루틴 계획표](https://m.blog.naver.com/loraticon/224049678456)** - 매일 반복되는 할 일과 100일 챌린지 등 꾸준한 습관을 만들어주는 루틴 관리 템플릿 [노션 공식 마켓플레이스 바로가기](https://www.notion.com/templates/loraticon-routine-planner)
-- **[게임 로그 레코드 (Game Log Record)]** - 플레이한 게임의 진행 상황, 스크린샷, 달성 업적 등을 나만의 아카이브로 예쁘게 남길 수 있는 게이머 맞춤형 노션 일지 [노션 공식 마켓플레이스 바로가기](https://www.notion.com/templates/gamelogrecord)
+- **게임 로그 레코드 (Game Log Record)** - 플레이한 게임의 진행 상황, 스크린샷, 달성 업적 등을 나만의 아카이브로 예쁘게 남길 수 있는 게이머 맞춤형 노션 일지 [노션 공식 마켓플레이스 바로가기](https://www.notion.com/templates/gamelogrecord)
 
 ## 🐣 Notion Guide & Shortcuts
 노션 입문자부터 심화 사용자까지, 작업 속도를 200% 올려주는 꿀팁과 위젯을 배포합니다.
